@@ -9,7 +9,9 @@ Our repository has two branches;
 The workflow that we will use is fairly simple (see explanation below this list):
 
 1. Clone the repo to your local machine.
+`git clone https://github.com/KeesVerweij/Molveno-Restaurant-system.git` 
 2. Check out a new "feature branch" and make changes (e.g. feature-update-readme).
+`git checkout -b feature-branch`
 3. Push your feature branch to Github.
 4. Create a pull request to active-development.
 6. Make any requested changes.
