@@ -15,3 +15,5 @@ The workflow that we will use is fairly simple (see explanation below this list)
 6. Make any requested changes.
 7. The pull request is then merged into the active-development branch and the feature branch is deleted from the GitHub repo (and locally).
 8. When development is finalized after a sprint repeat steps 4 - 7 to merge the active-development branch into the master branch (without deleting it).
+
+![](https://raw.githubusercontent.com/KeesVerweij/Molveno-Restaurant-system/master/Workflow.png)
