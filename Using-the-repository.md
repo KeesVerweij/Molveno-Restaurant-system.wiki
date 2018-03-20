@@ -10,8 +10,8 @@ The workflow that we will use is fairly simple (see explanation below this list)
 
 1. Clone the repo to your local machine.
 2. Check out a new "feature branch" and make changes (e.g. feature-update-readme).
-3. Push your topic branch to Github.
+3. Push your feature branch to Github.
 4. Create a pull request to active-development.
 6. Make any requested changes.
 7. The pull request is then merged into the active-development branch and the feature branch is deleted from the GitHub repo (and locally).
-8. When development is finalized after a sprint repeat steps 4 - 7 to merge the active-development branch into the master branch.
+8. When development is finalized after a sprint repeat steps 4 - 7 to merge the active-development branch into the master branch (without deleting it).
