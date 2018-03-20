@@ -4,7 +4,9 @@ Inspired by [this](https://code.tutsplus.com/tutorials/how-to-collaborate-on-git
 
 **handy links:**
 [try GitHub beginner tutorial](https://try.github.io)
+
 [good and simple overview of git](http://rogerdudler.github.io/git-guide/)
+
 [git commands cheatsheet](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
 
 Our repository has two branches;
