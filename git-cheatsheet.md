@@ -1,4 +1,13 @@
-These are common Git commands used in various situations:
+**handy links:**
+
+* [try GitHub beginner tutorial](https://try.github.io)
+* [good and simple overview of git](http://rogerdudler.github.io/git-guide/)
+* [git commands cheatsheet](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
+* [general workflow for contributing to GitHub projects](https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267)
+
+***
+
+**These are common Git commands used in various situations:**
 
 start a working area (see also: git help tutorial)
    clone      Clone a repository into a new directory
