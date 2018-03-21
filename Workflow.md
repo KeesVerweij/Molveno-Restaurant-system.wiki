@@ -1,13 +1,3 @@
-Inspired by [this](https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267). where a more general workflow for contributing to GitHub projects can be found.
-
-**handy links:**
-
-[try GitHub beginner tutorial](https://try.github.io)
-
-[good and simple overview of git](http://rogerdudler.github.io/git-guide/)
-
-[git commands cheatsheet](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
-***
 #### Workflow
 Our repository has two branches;
 1. Master: We use this for parts of the project that are finished. 
